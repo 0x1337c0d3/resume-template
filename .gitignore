@@ -47,3 +47,4 @@ score/*.md
 # Sensitive notes or drafts
 scratch/
 private-notes.md
+.claude-logs/
